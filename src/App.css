@@ -1,0 +1,65 @@
+#main{
+  height:100vh;
+  width:100%;
+  padding:0% 12% 0% 12%;
+}
+
+#main h1{
+  text-align: center;
+ 
+}
+
+.genre-filter{
+  background-color:lightgrey;
+  width:100%;
+  padding:10px 10px;
+  border-radius: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.buttons{
+  display:flex;
+  gap:20px;
+  justify-content: space-around;
+}
+
+table{
+  border:2px solid black;
+  width:100%;
+  text-align: left;
+  justify-content: space-around;
+}
+
+th,td{
+  border:1px solid black;
+  padding: 10px 10px;
+}
+
+
+@media screen and (max-width:600px){
+  #main{
+    padding:0% 2% 0% 2%;
+  }
+  #main h1{
+    font-size: 25px;
+  }
+  .genre-filter{
+    width:90vw;
+    flex-direction: column;
+  }
+  .buttons{
+    width:90vw;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  button{
+    
+    width:60px;
+    font-size: 8px;
+  }
+  table{
+    width:90vw;
+  }
+}
